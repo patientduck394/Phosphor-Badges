@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Phosphor Badges</title>
+<style>
+:root { color-scheme: dark; --bg: #101521; --card: #182033; --ink: #e8ecf6; --dim: #8e98b3; --line: #27314b; --accent: #00d4ff; }
+* { box-sizing: border-box; } body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+header { padding: 40px 20px 10px; max-width: 1100px; margin: 0 auto; } h1 { margin: 0 0 6px; font-size: 32px; } p { color: var(--dim); margin: 4px 0; }
+main { max-width: 1100px; margin: 0 auto; padding: 10px 20px 60px; }
+input { width: 100%; max-width: 420px; padding: 10px 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--card); color: var(--ink); font: inherit; margin: 14px 0 6px; }
+h2 { margin: 28px 0 10px; font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--dim); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 10px; }
+.b { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 12px 6px 10px; text-align: center; cursor: pointer; transition: transform .15s, border-color .15s; }
+.b:hover { transform: translateY(-3px); border-color: var(--accent); } .b img { width: 64px; height: 64px; } .b b { display: block; font-size: 12.5px; margin-top: 4px; } .b span { display: block; font-size: 11px; color: var(--dim); }
+code { color: #ffb066; } a { color: var(--accent); }
+</style></head><body>
+<header><h1>Phosphor Badges</h1><p id="count"></p><p>Every badge is free for everything: public domain, under the <a href="UNLICENSE">Unlicense</a> and <a href="LICENSE-CC0.txt">CC0 1.0</a> (use whichever you like). Click a badge to copy its file name.</p><input id="q" placeholder="Search badges..." autocomplete="off"></header>
+<main id="m"></main>
+<script>
+fetch('badges.json').then(r => r.json()).then(d => {
+  const m = document.getElementById('m'), q = document.getElementById('q'); document.getElementById('count').textContent = d.badges.length + ' badges in ' + d.groups.length + ' groups, as SVG files.';
+  function draw() {
+    const t = q.value.trim().toLowerCase(); m.textContent = '';
+    d.groups.forEach(g => {
+      const list = d.badges.filter(b => b.group === g && (!t || (b.name + ' ' + b.id + ' ' + b.description).toLowerCase().includes(t)));
+      if (!list.length) return;
+      const h = document.createElement('h2'); h.textContent = g + ' (' + list.length + ')'; m.append(h);
+      const grid = document.createElement('div'); grid.className = 'grid';
+      list.forEach(b => { const e = document.createElement('div'); e.className = 'b'; e.title = b.description; e.innerHTML = '<img alt=""><b></b><span></span>'; e.querySelector('img').src = b.svg; e.querySelector('b').textContent = b.name; e.querySelector('span').textContent = b.id + '.svg'; e.onclick = () => { try { navigator.clipboard.writeText(b.id + '.svg'); } catch (x) {} }; grid.append(e); });
+      m.append(grid);
+    });
+  }
+  q.addEventListener('input', draw); draw();
+});
+</script></body></html>

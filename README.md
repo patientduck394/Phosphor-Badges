@@ -1,0 +1,30 @@
+# Phosphor Badges
+
+**193 badge symbols for chat apps and websites. Free for everything: public domain, under the Unlicense and CC0 (pick either).**
+
+These are the badges used by [Phosphor](https://phosphor.radii-office.com), a chat app. Every badge is one symbol filled with a glossy **Reflection Shine** look: a flat white shine over the top half, the plain color below it, a bright tint rising from the bottom, and a dark outline of the same color. Only three colors are used, the Poolside cyan, blue and orange.
+
+* `svg/` has one finished file per badge (`moderator.svg`, `nightowl.svg`, ...), drawn on a 24 unit grid and ready to use at any size.
+* `badges.json` lists every badge: `id`, `name`, `description`, `group`, `color`, the Radiivam `icon` it is drawn from, and its `shapes` (path data).
+* `index.html` is a gallery with search (open it next to `badges.json`, over a local web server).
+* `badge-set.js` is the same data for a browser (`window.PHBG_SET`) and `ids.js` is the list of ids for a server.
+
+## The groups
+
+Team, Community, Creators, Achievements, Streaks and time, Social, Explorers, Interests, Nature and seasons, Tech, Phosphor firsts and Events.
+
+## Use them
+
+```html
+<img src="svg/verified.svg" width="32" height="32" alt="Verified">
+```
+
+To make your own colors, run `node build.mjs` after changing `COLORS` at the top of `build.mjs`, or edit the three color stops in a file by hand.
+
+## Rebuild
+
+`node build.mjs` writes `svg/`, `badges.json`, `badge-set.js`, `ids.js` and `icons.json` from `source.mjs` (the list of badges) and the Radiivam icons (`icons.json`, outline icons drawn from scratch, also public domain).
+
+## License
+
+Public domain. Use it under the [Unlicense](UNLICENSE) or [CC0 1.0](LICENSE-CC0.txt), whichever you like. No credit needed.
