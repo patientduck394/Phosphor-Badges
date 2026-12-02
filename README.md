@@ -27,4 +27,8 @@ To make your own colors, run `node build.mjs` after changing `COLORS` at the top
 
 ## License
 
-Public domain. Use it under the [Unlicense](UNLICENSE) or [CC0 1.0](LICENSE-CC0.txt), whichever you like. No credit needed.
+Public domain. Use it under the [Unlicense](LICENSE) or [CC0 1.0](LICENSE-CC0.txt), whichever you like. No credit needed.
+
+## Two licenses, your choice
+
+This work is dedicated to the public domain. Use it under the **Unlicense** (the `LICENSE` file) or **CC0 1.0 Universal** (`LICENSE-CC0.txt`), whichever you like. You can copy it, change it, sell it and share it with no credit and no conditions.
