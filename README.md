@@ -21,6 +21,10 @@ Team, Community, Creators, Achievements, Streaks and time, Social, Explorers, In
 
 To make your own colors, run `node build.mjs` after changing `COLORS` at the top of `build.mjs`, or edit the three color stops in a file by hand.
 
+## Important and less important badges
+
+`badges.json` marks the badges of the Team group as `important` (verified, admin, staff and so on). Phosphor shows those in color next to a name and draws every other badge in gray inside a "..." menu. The SVG files here keep the full colors for all 193.
+
 ## Rebuild
 
 `node build.mjs` writes `svg/`, `badges.json`, `badge-set.js`, `ids.js` and `icons.json` from `source.mjs` (the list of badges) and the Radiivam icons (`icons.json`, outline icons drawn from scratch, also public domain).
