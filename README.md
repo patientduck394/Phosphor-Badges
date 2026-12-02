@@ -2,7 +2,7 @@
 
 **193 badge symbols for chat apps and websites. Free for everything: public domain, under the Unlicense and CC0 (pick either).**
 
-These are the badges used by [Phosphor](https://phosphor.radii-office.com), a chat app. Every badge is one symbol filled with a glossy **Reflection Shine** look: a flat white shine over the top half, the plain color below it, a bright tint rising from the bottom, and a dark outline of the same color. Only three colors are used, the Poolside cyan, blue and orange.
+These are the badges used by [Phosphor](https://phosphor.radii-office.com), a chat app. Every badge is one symbol filled with a glossy **Reflection Shine** look: a flat white shine over the top half, the plain color below it, a bright tint rising from the bottom, and a dark outline of the same color. The colors come from the Poolside palettes: cool cyans and blues (Cyan, Chlorine, Lagoon, Ice, Splash, Blue, High Dive, Deep Lane, Aqua, Deep Dive) and warm shades (Orange, Lido, Sunburn, Marmalade, Yellow, Mango, Orangeade, Creamsicle, Lemon, Apricot). Every badge's color name is in `badges.json` (`colorName`).
 
 * `svg/` has one finished file per badge (`moderator.svg`, `nightowl.svg`, ...), drawn on a 24 unit grid and ready to use at any size.
 * `badges.json` lists every badge: `id`, `name`, `description`, `group`, `color`, the Radiivam `icon` it is drawn from, and its `shapes` (path data).

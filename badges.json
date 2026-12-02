@@ -20,6 +20,7 @@
    "description": "This account is the real thing.",
    "group": "Team",
    "color": "#00d4ff",
+   "colorName": "cyan",
    "icon": null,
    "svg": "svg/verified.svg",
    "shapes": [
@@ -39,6 +40,7 @@
    "description": "Runs Phosphor and keeps it safe.",
    "group": "Team",
    "color": "#ff9b3d",
+   "colorName": "orange",
    "icon": null,
    "svg": "svg/admin.svg",
    "shapes": [
@@ -58,6 +60,7 @@
    "description": "Part of the Phosphor team.",
    "group": "Team",
    "color": "#3b82f6",
+   "colorName": "blue",
    "icon": null,
    "svg": "svg/staff.svg",
    "shapes": [
@@ -76,7 +79,8 @@
    "name": "Developer",
    "description": "Builds things for Phosphor.",
    "group": "Team",
-   "color": "#3b82f6",
+   "color": "#1ea7fd",
+   "colorName": "blue",
    "icon": null,
    "svg": "svg/developer.svg",
    "shapes": [
@@ -91,7 +95,8 @@
    "name": "Supporter",
    "description": "Helps Phosphor grow.",
    "group": "Team",
-   "color": "#ff9b3d",
+   "color": "#ffa94d",
+   "colorName": "orange",
    "icon": null,
    "svg": "svg/supporter.svg",
    "shapes": [
@@ -106,7 +111,8 @@
    "name": "Early member",
    "description": "Here since the very start.",
    "group": "Team",
-   "color": "#ff9b3d",
+   "color": "#ff8a3d",
+   "colorName": "orange",
    "icon": null,
    "svg": "svg/early.svg",
    "shapes": [
@@ -121,7 +127,8 @@
    "name": "Founder",
    "description": "Started a server that others joined.",
    "group": "Team",
-   "color": "#ff9b3d",
+   "color": "#ff7f11",
+   "colorName": "lido",
    "icon": "landmark",
    "svg": "svg/founder.svg",
    "shapes": [
@@ -144,7 +151,8 @@
    "name": "Server owner",
    "description": "Owns a whole server.",
    "group": "Team",
-   "color": "#ff9b3d",
+   "color": "#f4511e",
+   "colorName": "sunburn",
    "icon": "key",
    "svg": "svg/owner.svg",
    "shapes": [
@@ -163,7 +171,8 @@
    "name": "Partner",
    "description": "Works closely with the Phosphor team.",
    "group": "Team",
-   "color": "#00d4ff",
+   "color": "#22d3ee",
+   "colorName": "chlorine",
    "icon": "link2",
    "svg": "svg/partner.svg",
    "shapes": [
@@ -186,7 +195,8 @@
    "name": "Beta tester",
    "description": "Tried new things before everyone else.",
    "group": "Team",
-   "color": "#3b82f6",
+   "color": "#00b3ff",
+   "colorName": "highdive",
    "icon": "plug",
    "svg": "svg/betatester.svg",
    "shapes": [
@@ -209,7 +219,8 @@
    "name": "Bug hunter",
    "description": "Found and reported a real bug.",
    "group": "Team",
-   "color": "#ff9b3d",
+   "color": "#f4511e",
+   "colorName": "sunburn",
    "icon": "bug",
    "svg": "svg/bughunter.svg",
    "shapes": [
@@ -228,7 +239,8 @@
    "name": "Security friend",
    "description": "Reported a security problem the right way.",
    "group": "Team",
-   "color": "#00d4ff",
+   "color": "#06b6d4",
+   "colorName": "lagoon",
    "icon": "shieldCheck",
    "svg": "svg/security.svg",
    "shapes": [
@@ -247,7 +259,8 @@
    "name": "Moderator",
    "description": "Keeps a community friendly.",
    "group": "Community",
-   "color": "#00d4ff",
+   "color": "#22d3ee",
+   "colorName": "chlorine",
    "icon": "shield",
    "svg": "svg/moderator.svg",
    "shapes": [
@@ -262,7 +275,8 @@
    "name": "Helper",
    "description": "Always answers questions.",
    "group": "Community",
-   "color": "#00d4ff",
+   "color": "#06b6d4",
+   "colorName": "lagoon",
    "icon": "help",
    "svg": "svg/helper.svg",
    "shapes": [
@@ -285,7 +299,8 @@
    "name": "Ambassador",
    "description": "Tells the world about Phosphor.",
    "group": "Community",
-   "color": "#ff9b3d",
+   "color": "#ff7f11",
+   "colorName": "lido",
    "icon": "megaphone",
    "svg": "svg/ambassador.svg",
    "shapes": [
@@ -308,7 +323,8 @@
    "name": "Welcomer",
    "description": "Says hello to every newcomer.",
    "group": "Community",
-   "color": "#00d4ff",
+   "color": "#ffd23f",
+   "colorName": "yellow",
    "icon": "smile",
    "svg": "svg/welcomer.svg",
    "shapes": [
@@ -335,7 +351,8 @@
    "name": "Organizer",
    "description": "Plans the events everyone shows up to.",
    "group": "Community",
-   "color": "#3b82f6",
+   "color": "#2f80ed",
+   "colorName": "deeplane",
    "icon": "calendar",
    "svg": "svg/organizer.svg",
    "shapes": [
@@ -354,7 +371,8 @@
    "name": "Host",
    "description": "Runs the voice hangouts.",
    "group": "Community",
-   "color": "#ff9b3d",
+   "color": "#ff7f11",
+   "colorName": "lido",
    "icon": "mic",
    "svg": "svg/host.svg",
    "shapes": [
@@ -377,7 +395,8 @@
    "name": "Guide",
    "description": "Shows people around.",
    "group": "Community",
-   "color": "#00d4ff",
+   "color": "#38bdf8",
+   "colorName": "ice",
    "icon": "compass",
    "svg": "svg/guide.svg",
    "shapes": [
@@ -396,7 +415,8 @@
    "name": "Mentor",
    "description": "Teaches others what they know.",
    "group": "Community",
-   "color": "#3b82f6",
+   "color": "#0ea5e9",
+   "colorName": "aqua",
    "icon": "graduation",
    "svg": "svg/mentor.svg",
    "shapes": [
@@ -419,7 +439,8 @@
    "name": "Translator",
    "description": "Makes things work in more languages.",
    "group": "Community",
-   "color": "#00d4ff",
+   "color": "#3ad7ff",
+   "colorName": "splash",
    "icon": "globe",
    "svg": "svg/translator.svg",
    "shapes": [
@@ -442,7 +463,8 @@
    "name": "Curator",
    "description": "Picks the best things to share.",
    "group": "Community",
-   "color": "#3b82f6",
+   "color": "#1d4ed8",
+   "colorName": "deepdive",
    "icon": "listChecks",
    "svg": "svg/curator.svg",
    "shapes": [
@@ -466,6 +488,7 @@
    "description": "Keeps the pinned things in order.",
    "group": "Community",
    "color": "#3b82f6",
+   "colorName": "blue",
    "icon": "book",
    "svg": "svg/librarian.svg",
    "shapes": [
@@ -484,7 +507,8 @@
    "name": "Archivist",
    "description": "Saves what should not be forgotten.",
    "group": "Community",
-   "color": "#ff9b3d",
+   "color": "#fb8c00",
+   "colorName": "marmalade",
    "icon": "archive",
    "svg": "svg/archivist.svg",
    "shapes": [
@@ -508,6 +532,7 @@
    "description": "Calms things down.",
    "group": "Community",
    "color": "#00d4ff",
+   "colorName": "cyan",
    "icon": "heart",
    "svg": "svg/peacemaker.svg",
    "shapes": [
@@ -522,7 +547,8 @@
    "name": "Sharp eyes",
    "description": "Spots problems early.",
    "group": "Community",
-   "color": "#3b82f6",
+   "color": "#00b3ff",
+   "colorName": "highdive",
    "icon": "eye",
    "svg": "svg/watcher.svg",
    "shapes": [
@@ -541,7 +567,8 @@
    "name": "Greeter",
    "description": "Welcomes people at the door.",
    "group": "Community",
-   "color": "#ff9b3d",
+   "color": "#ffd23f",
+   "colorName": "yellow",
    "icon": "userPlus",
    "svg": "svg/greeter.svg",
    "shapes": [
@@ -564,7 +591,8 @@
    "name": "Team player",
    "description": "Works well with everyone.",
    "group": "Community",
-   "color": "#00d4ff",
+   "color": "#22d3ee",
+   "colorName": "chlorine",
    "icon": "users",
    "svg": "svg/teamplayer.svg",
    "shapes": [
@@ -591,7 +619,8 @@
    "name": "Artist",
    "description": "Makes pictures people love.",
    "group": "Creators",
-   "color": "#ff9b3d",
+   "color": "#ffb03b",
+   "colorName": "mango",
    "icon": "palette",
    "svg": "svg/artist.svg",
    "shapes": [
@@ -618,7 +647,8 @@
    "name": "Designer",
    "description": "Draws shapes with care.",
    "group": "Creators",
-   "color": "#00d4ff",
+   "color": "#06b6d4",
+   "colorName": "lagoon",
    "icon": "bezierPen",
    "svg": "svg/designer.svg",
    "shapes": [
@@ -645,7 +675,8 @@
    "name": "Writer",
    "description": "Writes things worth reading.",
    "group": "Creators",
-   "color": "#3b82f6",
+   "color": "#2f80ed",
+   "colorName": "deeplane",
    "icon": "penLine",
    "svg": "svg/writer.svg",
    "shapes": [
@@ -664,7 +695,8 @@
    "name": "Poet",
    "description": "Turns words into music.",
    "group": "Creators",
-   "color": "#ff9b3d",
+   "color": "#ff5a00",
+   "colorName": "orangeade",
    "icon": "quote",
    "svg": "svg/poet.svg",
    "shapes": [
@@ -683,7 +715,8 @@
    "name": "Musician",
    "description": "Makes music.",
    "group": "Creators",
-   "color": "#00d4ff",
+   "color": "#38bdf8",
+   "colorName": "ice",
    "icon": "music",
    "svg": "svg/musician.svg",
    "shapes": [
@@ -706,7 +739,8 @@
    "name": "Producer",
    "description": "Mixes and masters.",
    "group": "Creators",
-   "color": "#3b82f6",
+   "color": "#0ea5e9",
+   "colorName": "aqua",
    "icon": "headphones",
    "svg": "svg/producer.svg",
    "shapes": [
@@ -729,7 +763,8 @@
    "name": "Photographer",
    "description": "Shares photos worth a second look.",
    "group": "Creators",
-   "color": "#ff9b3d",
+   "color": "#ffa552",
+   "colorName": "creamsicle",
    "icon": "camera",
    "svg": "svg/photographer.svg",
    "shapes": [
@@ -748,7 +783,8 @@
    "name": "Filmmaker",
    "description": "Makes short films.",
    "group": "Creators",
-   "color": "#00d4ff",
+   "color": "#3ad7ff",
+   "colorName": "splash",
    "icon": "film",
    "svg": "svg/filmmaker.svg",
    "shapes": [
@@ -767,7 +803,8 @@
    "name": "Podcaster",
    "description": "Has a show.",
    "group": "Creators",
-   "color": "#ff9b3d",
+   "color": "#ffe45c",
+   "colorName": "lemon",
    "icon": "podcast",
    "svg": "svg/podcaster.svg",
    "shapes": [
@@ -790,7 +827,8 @@
    "name": "Streamer",
    "description": "Goes live for friends.",
    "group": "Creators",
-   "color": "#3b82f6",
+   "color": "#1d4ed8",
+   "colorName": "deepdive",
    "icon": "cast",
    "svg": "svg/streamer.svg",
    "shapes": [
@@ -813,7 +851,8 @@
    "name": "Illustrator",
    "description": "Draws with pencils and patience.",
    "group": "Creators",
-   "color": "#ff9b3d",
+   "color": "#ff9f5a",
+   "colorName": "apricot",
    "icon": "pencil",
    "svg": "svg/illustrator.svg",
    "shapes": [
@@ -833,6 +872,7 @@
    "description": "Draws on whiteboards with style.",
    "group": "Creators",
    "color": "#00d4ff",
+   "colorName": "cyan",
    "icon": "highlighter",
    "svg": "svg/inkwell.svg",
    "shapes": [
@@ -856,6 +896,7 @@
    "description": "Changes games and apps for the better.",
    "group": "Creators",
    "color": "#3b82f6",
+   "colorName": "blue",
    "icon": "puzzle",
    "svg": "svg/modder.svg",
    "shapes": [
@@ -871,6 +912,7 @@
    "description": "Builds things from nothing.",
    "group": "Creators",
    "color": "#ff9b3d",
+   "colorName": "orange",
    "icon": "hammer",
    "svg": "svg/builder.svg",
    "shapes": [
@@ -893,7 +935,8 @@
    "name": "Inventor",
    "description": "Has ideas that work.",
    "group": "Creators",
-   "color": "#00d4ff",
+   "color": "#ffe45c",
+   "colorName": "lemon",
    "icon": "lightbulb",
    "svg": "svg/inventor.svg",
    "shapes": [
@@ -912,7 +955,8 @@
    "name": "Coder",
    "description": "Writes code people use.",
    "group": "Creators",
-   "color": "#3b82f6",
+   "color": "#00b3ff",
+   "colorName": "highdive",
    "icon": "code",
    "svg": "svg/coder.svg",
    "shapes": [
@@ -927,7 +971,8 @@
    "name": "Architect",
    "description": "Plans big and builds well.",
    "group": "Creators",
-   "color": "#3b82f6",
+   "color": "#2f80ed",
+   "colorName": "deeplane",
    "icon": "building",
    "svg": "svg/architect.svg",
    "shapes": [
@@ -950,7 +995,8 @@
    "name": "Chef",
    "description": "Shares recipes that work.",
    "group": "Creators",
-   "color": "#ff9b3d",
+   "color": "#ff7f11",
+   "colorName": "lido",
    "icon": "pizza",
    "svg": "svg/chef.svg",
    "shapes": [
@@ -977,7 +1023,8 @@
    "name": "Sculptor",
    "description": "Shapes things in 3D.",
    "group": "Creators",
-   "color": "#00d4ff",
+   "color": "#22d3ee",
+   "colorName": "chlorine",
    "icon": "cube",
    "svg": "svg/sculptor.svg",
    "shapes": [
@@ -996,7 +1043,8 @@
    "name": "Typographer",
    "description": "Cares about letters.",
    "group": "Creators",
-   "color": "#3b82f6",
+   "color": "#0ea5e9",
+   "colorName": "aqua",
    "icon": "typeface",
    "svg": "svg/typographer.svg",
    "shapes": [
@@ -1015,7 +1063,8 @@
    "name": "Colorist",
    "description": "Has an eye for color.",
    "group": "Creators",
-   "color": "#ff9b3d",
+   "color": "#ff7f11",
+   "colorName": "lido",
    "icon": "swatches",
    "svg": "svg/colorist.svg",
    "shapes": [
@@ -1042,7 +1091,8 @@
    "name": "Editor",
    "description": "Makes good writing better.",
    "group": "Creators",
-   "color": "#00d4ff",
+   "color": "#06b6d4",
+   "colorName": "lagoon",
    "icon": "edit",
    "svg": "svg/editor.svg",
    "shapes": [
@@ -1061,7 +1111,8 @@
    "name": "Cartographer",
    "description": "Draws maps.",
    "group": "Creators",
-   "color": "#3b82f6",
+   "color": "#1d4ed8",
+   "colorName": "deepdive",
    "icon": "map",
    "svg": "svg/cartographer.svg",
    "shapes": [
@@ -1080,7 +1131,8 @@
    "name": "Champion",
    "description": "Won a server contest.",
    "group": "Achievements",
-   "color": "#ff9b3d",
+   "color": "#ffd23f",
+   "colorName": "yellow",
    "icon": "trophy",
    "svg": "svg/champion.svg",
    "shapes": [
@@ -1103,7 +1155,8 @@
    "name": "Medalist",
    "description": "Placed in a contest.",
    "group": "Achievements",
-   "color": "#3b82f6",
+   "color": "#ffb03b",
+   "colorName": "mango",
    "icon": "medal",
    "svg": "svg/medalist.svg",
    "shapes": [
@@ -1126,7 +1179,8 @@
    "name": "Winner",
    "description": "Came out on top.",
    "group": "Achievements",
-   "color": "#00d4ff",
+   "color": "#ffd23f",
+   "colorName": "yellow",
    "icon": "award",
    "svg": "svg/winner.svg",
    "shapes": [
@@ -1145,7 +1199,8 @@
    "name": "MVP",
    "description": "The most valuable person around.",
    "group": "Achievements",
-   "color": "#ff9b3d",
+   "color": "#ffd23f",
+   "colorName": "yellow",
    "icon": "star",
    "svg": "svg/mvp.svg",
    "shapes": [
@@ -1160,7 +1215,8 @@
    "name": "Legend",
    "description": "People still talk about it.",
    "group": "Achievements",
-   "color": "#00d4ff",
+   "color": "#ffd23f",
+   "colorName": "yellow",
    "icon": "sparkles",
    "svg": "svg/legend.svg",
    "shapes": [
@@ -1184,6 +1240,7 @@
    "description": "Finished everything on the list.",
    "group": "Achievements",
    "color": "#3b82f6",
+   "colorName": "blue",
    "icon": "checkCircle",
    "svg": "svg/perfectionist.svg",
    "shapes": [
@@ -1202,7 +1259,8 @@
    "name": "Sharpshooter",
    "description": "Never misses.",
    "group": "Achievements",
-   "color": "#ff9b3d",
+   "color": "#f4511e",
+   "colorName": "sunburn",
    "icon": "target",
    "svg": "svg/sharpshooter.svg",
    "shapes": [
@@ -1225,7 +1283,8 @@
    "name": "Brainiac",
    "description": "Wins every quiz.",
    "group": "Achievements",
-   "color": "#00d4ff",
+   "color": "#38bdf8",
+   "colorName": "ice",
    "icon": "brain",
    "svg": "svg/brainiac.svg",
    "shapes": [
@@ -1244,7 +1303,8 @@
    "name": "Puzzle master",
    "description": "Solves what others cannot.",
    "group": "Achievements",
-   "color": "#ff9b3d",
+   "color": "#fb8c00",
+   "colorName": "marmalade",
    "icon": "puzzle",
    "svg": "svg/puzzlemaster.svg",
    "shapes": [
@@ -1259,7 +1319,8 @@
    "name": "High score",
    "description": "Topped the leaderboard.",
    "group": "Achievements",
-   "color": "#3b82f6",
+   "color": "#ffe45c",
+   "colorName": "lemon",
    "icon": "trendingUp",
    "svg": "svg/highscore.svg",
    "shapes": [
@@ -1278,7 +1339,8 @@
    "name": "Comeback",
    "description": "Turned it all around.",
    "group": "Achievements",
-   "color": "#00d4ff",
+   "color": "#3ad7ff",
+   "colorName": "splash",
    "icon": "undo",
    "svg": "svg/comeback.svg",
    "shapes": [
@@ -1297,7 +1359,8 @@
    "name": "Clutch",
    "description": "Saved the day at the last second.",
    "group": "Achievements",
-   "color": "#ff9b3d",
+   "color": "#f4511e",
+   "colorName": "sunburn",
    "icon": "hourglass",
    "svg": "svg/clutch.svg",
    "shapes": [
@@ -1320,7 +1383,8 @@
    "name": "Fast learner",
    "description": "Picks things up quickly.",
    "group": "Achievements",
-   "color": "#3b82f6",
+   "color": "#00b3ff",
+   "colorName": "highdive",
    "icon": "fastForward",
    "svg": "svg/fastlearner.svg",
    "shapes": [
@@ -1340,6 +1404,7 @@
    "description": "Good at everything.",
    "group": "Achievements",
    "color": "#00d4ff",
+   "colorName": "cyan",
    "icon": "layersStack",
    "svg": "svg/allrounder.svg",
    "shapes": [
@@ -1358,7 +1423,8 @@
    "name": "Gold star",
    "description": "Got a gold star from the team.",
    "group": "Achievements",
-   "color": "#ff9b3d",
+   "color": "#ffd23f",
+   "colorName": "yellow",
    "icon": "starTool",
    "svg": "svg/goldstar.svg",
    "shapes": [
@@ -1373,7 +1439,8 @@
    "name": "Diamond",
    "description": "Rare and bright.",
    "group": "Achievements",
-   "color": "#00d4ff",
+   "color": "#22d3ee",
+   "colorName": "chlorine",
    "icon": "diamond",
    "svg": "svg/diamond.svg",
    "shapes": [
@@ -1388,7 +1455,8 @@
    "name": "Crowned",
    "description": "Wears the crown for now.",
    "group": "Achievements",
-   "color": "#ff9b3d",
+   "color": "#ffd23f",
+   "colorName": "yellow",
    "icon": "pentagon",
    "svg": "svg/crowned.svg",
    "shapes": [
@@ -1403,7 +1471,8 @@
    "name": "One week streak",
    "description": "Showed up seven days in a row.",
    "group": "Streaks and time",
-   "color": "#ff9b3d",
+   "color": "#f4511e",
+   "colorName": "sunburn",
    "icon": "flame",
    "svg": "svg/streak7.svg",
    "shapes": [
@@ -1422,7 +1491,8 @@
    "name": "Thirty day streak",
    "description": "Showed up for a whole month.",
    "group": "Streaks and time",
-   "color": "#00d4ff",
+   "color": "#06b6d4",
+   "colorName": "lagoon",
    "icon": "flame",
    "svg": "svg/streak30.svg",
    "shapes": [
@@ -1441,7 +1511,8 @@
    "name": "Hundred day streak",
    "description": "A hundred days in a row!",
    "group": "Streaks and time",
-   "color": "#3b82f6",
+   "color": "#ff5a00",
+   "colorName": "orangeade",
    "icon": "flame",
    "svg": "svg/streak100.svg",
    "shapes": [
@@ -1460,7 +1531,8 @@
    "name": "Regular",
    "description": "Here almost every day.",
    "group": "Streaks and time",
-   "color": "#00d4ff",
+   "color": "#38bdf8",
+   "colorName": "ice",
    "icon": "calendarCheck",
    "svg": "svg/regular.svg",
    "shapes": [
@@ -1483,7 +1555,8 @@
    "name": "Veteran",
    "description": "Has been around for a long time.",
    "group": "Streaks and time",
-   "color": "#3b82f6",
+   "color": "#2f80ed",
+   "colorName": "deeplane",
    "icon": "history",
    "svg": "svg/veteran.svg",
    "shapes": [
@@ -1506,7 +1579,8 @@
    "name": "Night owl",
    "description": "Chats while everyone sleeps.",
    "group": "Streaks and time",
-   "color": "#3b82f6",
+   "color": "#1d4ed8",
+   "colorName": "deepdive",
    "icon": "moon",
    "svg": "svg/nightowl.svg",
    "shapes": [
@@ -1521,7 +1595,8 @@
    "name": "Early bird",
    "description": "First one up in the morning.",
    "group": "Streaks and time",
-   "color": "#ff9b3d",
+   "color": "#ffe45c",
+   "colorName": "lemon",
    "icon": "sunrise",
    "svg": "svg/earlybird.svg",
    "shapes": [
@@ -1544,7 +1619,8 @@
    "name": "Marathon",
    "description": "Stayed in a voice call for hours.",
    "group": "Streaks and time",
-   "color": "#00d4ff",
+   "color": "#3ad7ff",
+   "colorName": "splash",
    "icon": "stopwatch",
    "svg": "svg/marathon.svg",
    "shapes": [
@@ -1571,7 +1647,8 @@
    "name": "Speedy",
    "description": "Replies in a flash.",
    "group": "Streaks and time",
-   "color": "#ff9b3d",
+   "color": "#ff5a00",
+   "colorName": "orangeade",
    "icon": "timer",
    "svg": "svg/speedy.svg",
    "shapes": [
@@ -1595,6 +1672,7 @@
    "description": "Joined a year ago.",
    "group": "Streaks and time",
    "color": "#00d4ff",
+   "colorName": "cyan",
    "icon": "calendar",
    "svg": "svg/oneyear.svg",
    "shapes": [
@@ -1613,7 +1691,8 @@
    "name": "Two years",
    "description": "Joined two years ago.",
    "group": "Streaks and time",
-   "color": "#3b82f6",
+   "color": "#0ea5e9",
+   "colorName": "aqua",
    "icon": "calendar",
    "svg": "svg/twoyears.svg",
    "shapes": [
@@ -1632,7 +1711,8 @@
    "name": "Three years",
    "description": "Joined three years ago.",
    "group": "Streaks and time",
-   "color": "#ff9b3d",
+   "color": "#ffd23f",
+   "colorName": "yellow",
    "icon": "calendar",
    "svg": "svg/threeyears.svg",
    "shapes": [
@@ -1651,7 +1731,8 @@
    "name": "Clockwork",
    "description": "Always on time.",
    "group": "Streaks and time",
-   "color": "#00d4ff",
+   "color": "#22d3ee",
+   "colorName": "chlorine",
    "icon": "clock",
    "svg": "svg/clockwork.svg",
    "shapes": [
@@ -1670,7 +1751,8 @@
    "name": "Patient",
    "description": "Waited for the good part.",
    "group": "Streaks and time",
-   "color": "#3b82f6",
+   "color": "#1d4ed8",
+   "colorName": "deepdive",
    "icon": "hourglass",
    "svg": "svg/patient.svg",
    "shapes": [
@@ -1693,7 +1775,8 @@
    "name": "Wake up call",
    "description": "Reminds everyone of things.",
    "group": "Streaks and time",
-   "color": "#ff9b3d",
+   "color": "#f4511e",
+   "colorName": "sunburn",
    "icon": "alarm",
    "svg": "svg/alarm.svg",
    "shapes": [
@@ -1716,7 +1799,8 @@
    "name": "Friendly",
    "description": "Everybody likes talking to you.",
    "group": "Social",
-   "color": "#00d4ff",
+   "color": "#ffe45c",
+   "colorName": "lemon",
    "icon": "smile",
    "svg": "svg/friendly.svg",
    "shapes": [
@@ -1743,7 +1827,8 @@
    "name": "Popular",
    "description": "Has a lot of friends here.",
    "group": "Social",
-   "color": "#ff9b3d",
+   "color": "#ffb03b",
+   "colorName": "mango",
    "icon": "users",
    "svg": "svg/popular.svg",
    "shapes": [
@@ -1771,6 +1856,7 @@
    "description": "Introduces people to each other.",
    "group": "Social",
    "color": "#3b82f6",
+   "colorName": "blue",
    "icon": "link",
    "svg": "svg/connector.svg",
    "shapes": [
@@ -1789,7 +1875,8 @@
    "name": "Conversationalist",
    "description": "Keeps chats going.",
    "group": "Social",
-   "color": "#00d4ff",
+   "color": "#06b6d4",
+   "colorName": "lagoon",
    "icon": "chat",
    "svg": "svg/talker.svg",
    "shapes": [
@@ -1804,7 +1891,8 @@
    "name": "Storyteller",
    "description": "Tells the best stories.",
    "group": "Social",
-   "color": "#ff9b3d",
+   "color": "#ff5a00",
+   "colorName": "orangeade",
    "icon": "chats",
    "svg": "svg/storyteller.svg",
    "shapes": [
@@ -1823,7 +1911,8 @@
    "name": "Chatterbox",
    "description": "Has a lot to say.",
    "group": "Social",
-   "color": "#3b82f6",
+   "color": "#00b3ff",
+   "colorName": "highdive",
    "icon": "chatDots",
    "svg": "svg/chatty.svg",
    "shapes": [
@@ -1850,7 +1939,8 @@
    "name": "Kind",
    "description": "Makes people feel good.",
    "group": "Social",
-   "color": "#ff9b3d",
+   "color": "#f4511e",
+   "colorName": "sunburn",
    "icon": "heart",
    "svg": "svg/kind.svg",
    "shapes": [
@@ -1865,7 +1955,8 @@
    "name": "Generous",
    "description": "Gives without being asked.",
    "group": "Social",
-   "color": "#00d4ff",
+   "color": "#38bdf8",
+   "colorName": "ice",
    "icon": "gift",
    "svg": "svg/generous.svg",
    "shapes": [
@@ -1896,7 +1987,8 @@
    "name": "Lifesaver",
    "description": "Helped out when it counted.",
    "group": "Social",
-   "color": "#ff9b3d",
+   "color": "#f4511e",
+   "colorName": "sunburn",
    "icon": "heartPulse",
    "svg": "svg/lifesaver.svg",
    "shapes": [
@@ -1915,7 +2007,8 @@
    "name": "Cheerleader",
    "description": "Cheers everyone on.",
    "group": "Social",
-   "color": "#3b82f6",
+   "color": "#2f80ed",
+   "colorName": "deeplane",
    "icon": "thumbsUp",
    "svg": "svg/cheerleader.svg",
    "shapes": [
@@ -1938,7 +2031,8 @@
    "name": "High five",
    "description": "Always ready for one.",
    "group": "Social",
-   "color": "#00d4ff",
+   "color": "#3ad7ff",
+   "colorName": "splash",
    "icon": "hand",
    "svg": "svg/highfive.svg",
    "shapes": [
@@ -1961,7 +2055,8 @@
    "name": "Pen pal",
    "description": "Writes lovely long messages.",
    "group": "Social",
-   "color": "#3b82f6",
+   "color": "#0ea5e9",
+   "colorName": "aqua",
    "icon": "mail",
    "svg": "svg/pen-pal.svg",
    "shapes": [
@@ -1981,6 +2076,7 @@
    "description": "Hears what people mean.",
    "group": "Social",
    "color": "#00d4ff",
+   "colorName": "cyan",
    "icon": "volume",
    "svg": "svg/listener.svg",
    "shapes": [
@@ -1999,7 +2095,8 @@
    "name": "Reactor",
    "description": "Reacts to everything with the perfect emoji.",
    "group": "Social",
-   "color": "#ff9b3d",
+   "color": "#ffe45c",
+   "colorName": "lemon",
    "icon": "sparkles",
    "svg": "svg/reactor.svg",
    "shapes": [
@@ -2022,7 +2119,8 @@
    "name": "Joker",
    "description": "Makes people laugh.",
    "group": "Social",
-   "color": "#ff9b3d",
+   "color": "#ffe45c",
+   "colorName": "lemon",
    "icon": "smile",
    "svg": "svg/jokester.svg",
    "shapes": [
@@ -2049,7 +2147,8 @@
    "name": "In demand",
    "description": "Gets mentioned all the time.",
    "group": "Social",
-   "color": "#3b82f6",
+   "color": "#1d4ed8",
+   "colorName": "deepdive",
    "icon": "at",
    "svg": "svg/mentioned.svg",
    "shapes": [
@@ -2068,7 +2167,8 @@
    "name": "Explorer",
    "description": "Joined many different servers.",
    "group": "Explorers",
-   "color": "#00d4ff",
+   "color": "#22d3ee",
+   "colorName": "chlorine",
    "icon": "map",
    "svg": "svg/explorer.svg",
    "shapes": [
@@ -2088,6 +2188,7 @@
    "description": "Chats with people from all over.",
    "group": "Explorers",
    "color": "#3b82f6",
+   "colorName": "blue",
    "icon": "planet",
    "svg": "svg/globetrotter.svg",
    "shapes": [
@@ -2110,7 +2211,8 @@
    "name": "Pathfinder",
    "description": "Always finds the way.",
    "group": "Explorers",
-   "color": "#ff9b3d",
+   "color": "#ffa552",
+   "colorName": "creamsicle",
    "icon": "navigation",
    "svg": "svg/pathfinder.svg",
    "shapes": [
@@ -2125,7 +2227,8 @@
    "name": "Pioneer",
    "description": "Tried everything first.",
    "group": "Explorers",
-   "color": "#ff9b3d",
+   "color": "#ff5a00",
+   "colorName": "orangeade",
    "icon": "rocket",
    "svg": "svg/pioneer.svg",
    "shapes": [
@@ -2152,7 +2255,8 @@
    "name": "Trailblazer",
    "description": "Started a trend.",
    "group": "Explorers",
-   "color": "#00d4ff",
+   "color": "#06b6d4",
+   "colorName": "lagoon",
    "icon": "flag",
    "svg": "svg/trailblazer.svg",
    "shapes": [
@@ -2171,7 +2275,8 @@
    "name": "Summit",
    "description": "Reached the top.",
    "group": "Explorers",
-   "color": "#3b82f6",
+   "color": "#00b3ff",
+   "colorName": "highdive",
    "icon": "mountain",
    "svg": "svg/summit.svg",
    "shapes": [
@@ -2190,7 +2295,8 @@
    "name": "Deep diver",
    "description": "Goes all the way into things.",
    "group": "Explorers",
-   "color": "#00d4ff",
+   "color": "#06b6d4",
+   "colorName": "lagoon",
    "icon": "waves",
    "svg": "svg/deepdiver.svg",
    "shapes": [
@@ -2213,7 +2319,8 @@
    "name": "Sailor",
    "description": "Steady in rough chats.",
    "group": "Explorers",
-   "color": "#3b82f6",
+   "color": "#0ea5e9",
+   "colorName": "aqua",
    "icon": "ship",
    "svg": "svg/sailor.svg",
    "shapes": [
@@ -2232,7 +2339,8 @@
    "name": "Anchor",
    "description": "Keeps a server steady.",
    "group": "Explorers",
-   "color": "#ff9b3d",
+   "color": "#ffe45c",
+   "colorName": "lemon",
    "icon": "anchor",
    "svg": "svg/anchor.svg",
    "shapes": [
@@ -2251,7 +2359,8 @@
    "name": "Traveler",
    "description": "Shares trips and postcards.",
    "group": "Explorers",
-   "color": "#00d4ff",
+   "color": "#38bdf8",
+   "colorName": "ice",
    "icon": "train",
    "svg": "svg/traveler.svg",
    "shapes": [
@@ -2278,7 +2387,8 @@
    "name": "Cyclist",
    "description": "Rides everywhere.",
    "group": "Explorers",
-   "color": "#ff9b3d",
+   "color": "#ff9f5a",
+   "colorName": "apricot",
    "icon": "bike",
    "svg": "svg/cyclist.svg",
    "shapes": [
@@ -2301,7 +2411,8 @@
    "name": "Road tripper",
    "description": "Always on the road.",
    "group": "Explorers",
-   "color": "#3b82f6",
+   "color": "#ff7f11",
+   "colorName": "lido",
    "icon": "car",
    "svg": "svg/driver.svg",
    "shapes": [
@@ -2332,7 +2443,8 @@
    "name": "Hiker",
    "description": "Loves a good trail.",
    "group": "Explorers",
-   "color": "#ff9b3d",
+   "color": "#fb8c00",
+   "colorName": "marmalade",
    "icon": "mountain",
    "svg": "svg/hiker.svg",
    "shapes": [
@@ -2351,7 +2463,8 @@
    "name": "Scout",
    "description": "Finds things before they are popular.",
    "group": "Explorers",
-   "color": "#00d4ff",
+   "color": "#3ad7ff",
+   "colorName": "splash",
    "icon": "search",
    "svg": "svg/scout.svg",
    "shapes": [
@@ -2370,7 +2483,8 @@
    "name": "Gamer",
    "description": "Plays everything.",
    "group": "Interests",
-   "color": "#3b82f6",
+   "color": "#2f80ed",
+   "colorName": "deeplane",
    "icon": "gamepad",
    "svg": "svg/gamer.svg",
    "shapes": [
@@ -2398,6 +2512,7 @@
    "description": "Rolls dice with friends.",
    "group": "Interests",
    "color": "#ff9b3d",
+   "colorName": "orange",
    "icon": "dice",
    "svg": "svg/dicer.svg",
    "shapes": [
@@ -2433,6 +2548,7 @@
    "description": "Always reading.",
    "group": "Interests",
    "color": "#00d4ff",
+   "colorName": "cyan",
    "icon": "bookOpen",
    "svg": "svg/bookworm.svg",
    "shapes": [
@@ -2451,7 +2567,8 @@
    "name": "Music lover",
    "description": "Always has a song to share.",
    "group": "Interests",
-   "color": "#ff9b3d",
+   "color": "#ff7f11",
+   "colorName": "lido",
    "icon": "music",
    "svg": "svg/musiclover.svg",
    "shapes": [
@@ -2474,7 +2591,8 @@
    "name": "Foodie",
    "description": "Loves to eat.",
    "group": "Interests",
-   "color": "#ff9b3d",
+   "color": "#ff7f11",
+   "colorName": "lido",
    "icon": "pizza",
    "svg": "svg/foodie.svg",
    "shapes": [
@@ -2501,7 +2619,8 @@
    "name": "Coffee fan",
    "description": "Runs on coffee.",
    "group": "Interests",
-   "color": "#ff9b3d",
+   "color": "#fb8c00",
+   "colorName": "marmalade",
    "icon": "coffee",
    "svg": "svg/coffee.svg",
    "shapes": [
@@ -2524,7 +2643,8 @@
    "name": "Pet lover",
    "description": "Shares pictures of pets.",
    "group": "Interests",
-   "color": "#00d4ff",
+   "color": "#22d3ee",
+   "colorName": "chlorine",
    "icon": "paw",
    "svg": "svg/petlover.svg",
    "shapes": [
@@ -2555,7 +2675,8 @@
    "name": "Dog person",
    "description": "Loves dogs.",
    "group": "Interests",
-   "color": "#ff9b3d",
+   "color": "#f4511e",
+   "colorName": "sunburn",
    "icon": "bone",
    "svg": "svg/dogperson.svg",
    "shapes": [
@@ -2570,7 +2691,8 @@
    "name": "Stargazer",
    "description": "Looks up at night.",
    "group": "Interests",
-   "color": "#3b82f6",
+   "color": "#0ea5e9",
+   "colorName": "aqua",
    "icon": "planet",
    "svg": "svg/astronomer.svg",
    "shapes": [
@@ -2593,7 +2715,8 @@
    "name": "Scientist",
    "description": "Asks why.",
    "group": "Interests",
-   "color": "#00d4ff",
+   "color": "#06b6d4",
+   "colorName": "lagoon",
    "icon": "brain",
    "svg": "svg/scientist.svg",
    "shapes": [
@@ -2612,7 +2735,8 @@
    "name": "Chemist",
    "description": "Mixes things carefully.",
    "group": "Interests",
-   "color": "#3b82f6",
+   "color": "#1d4ed8",
+   "colorName": "deepdive",
    "icon": "droplets",
    "svg": "svg/chemist.svg",
    "shapes": [
@@ -2631,7 +2755,8 @@
    "name": "Doctor",
    "description": "Gives good advice.",
    "group": "Interests",
-   "color": "#00d4ff",
+   "color": "#38bdf8",
+   "colorName": "ice",
    "icon": "stethoscope",
    "svg": "svg/doctor.svg",
    "shapes": [
@@ -2659,6 +2784,7 @@
    "description": "Knows every film.",
    "group": "Interests",
    "color": "#3b82f6",
+   "colorName": "blue",
    "icon": "video",
    "svg": "svg/movie.svg",
    "shapes": [
@@ -2677,7 +2803,8 @@
    "name": "Radio fan",
    "description": "Tunes in.",
    "group": "Interests",
-   "color": "#ff9b3d",
+   "color": "#fb8c00",
+   "colorName": "marmalade",
    "icon": "radio",
    "svg": "svg/radio.svg",
    "shapes": [
@@ -2704,7 +2831,8 @@
    "name": "Collector",
    "description": "Collects things carefully.",
    "group": "Interests",
-   "color": "#00d4ff",
+   "color": "#3ad7ff",
+   "colorName": "splash",
    "icon": "package",
    "svg": "svg/collector.svg",
    "shapes": [
@@ -2723,7 +2851,8 @@
    "name": "Bargain hunter",
    "description": "Finds the best deals.",
    "group": "Interests",
-   "color": "#ff9b3d",
+   "color": "#ff7f11",
+   "colorName": "lido",
    "icon": "tagPrice",
    "svg": "svg/shopper.svg",
    "shapes": [
@@ -2742,7 +2871,8 @@
    "name": "Fitness fan",
    "description": "Keeps moving.",
    "group": "Interests",
-   "color": "#3b82f6",
+   "color": "#00b3ff",
+   "colorName": "highdive",
    "icon": "activity",
    "svg": "svg/fitness.svg",
    "shapes": [
@@ -2757,7 +2887,8 @@
    "name": "Sleepyhead",
    "description": "Loves a good nap.",
    "group": "Interests",
-   "color": "#00d4ff",
+   "color": "#1d4ed8",
+   "colorName": "deepdive",
    "icon": "moon",
    "svg": "svg/sleepy.svg",
    "shapes": [
@@ -2773,6 +2904,7 @@
    "description": "Joined in the spring.",
    "group": "Nature and seasons",
    "color": "#00d4ff",
+   "colorName": "cyan",
    "icon": "flower",
    "svg": "svg/spring.svg",
    "shapes": [
@@ -2803,7 +2935,8 @@
    "name": "Summer",
    "description": "Joined in the summer.",
    "group": "Nature and seasons",
-   "color": "#ff9b3d",
+   "color": "#ffd23f",
+   "colorName": "yellow",
    "icon": "sun",
    "svg": "svg/summer.svg",
    "shapes": [
@@ -2822,7 +2955,8 @@
    "name": "Autumn",
    "description": "Joined in the autumn.",
    "group": "Nature and seasons",
-   "color": "#ff9b3d",
+   "color": "#ff5a00",
+   "colorName": "orangeade",
    "icon": "leaf",
    "svg": "svg/autumn.svg",
    "shapes": [
@@ -2841,7 +2975,8 @@
    "name": "Winter",
    "description": "Joined in the winter.",
    "group": "Nature and seasons",
-   "color": "#00d4ff",
+   "color": "#38bdf8",
+   "colorName": "ice",
    "icon": "snowflake",
    "svg": "svg/winter.svg",
    "shapes": [
@@ -2860,7 +2995,8 @@
    "name": "Rainy day",
    "description": "Loves the sound of rain.",
    "group": "Nature and seasons",
-   "color": "#3b82f6",
+   "color": "#1d4ed8",
+   "colorName": "deepdive",
    "icon": "cloudRain",
    "svg": "svg/rainy.svg",
    "shapes": [
@@ -2879,7 +3015,8 @@
    "name": "Stormchaser",
    "description": "Loves a thunderstorm.",
    "group": "Nature and seasons",
-   "color": "#3b82f6",
+   "color": "#2f80ed",
+   "colorName": "deeplane",
    "icon": "cloudLightning",
    "svg": "svg/stormy.svg",
    "shapes": [
@@ -2898,7 +3035,8 @@
    "name": "Windy",
    "description": "Always in a breeze.",
    "group": "Nature and seasons",
-   "color": "#00d4ff",
+   "color": "#22d3ee",
+   "colorName": "chlorine",
    "icon": "wind",
    "svg": "svg/windy.svg",
    "shapes": [
@@ -2921,7 +3059,8 @@
    "name": "Sunny",
    "description": "Brightens every chat.",
    "group": "Nature and seasons",
-   "color": "#ff9b3d",
+   "color": "#ffd23f",
+   "colorName": "yellow",
    "icon": "cloudSun",
    "svg": "svg/sunny.svg",
    "shapes": [
@@ -2944,7 +3083,8 @@
    "name": "Plant parent",
    "description": "Keeps plants alive.",
    "group": "Nature and seasons",
-   "color": "#00d4ff",
+   "color": "#06b6d4",
+   "colorName": "lagoon",
    "icon": "leaf",
    "svg": "svg/plantparent.svg",
    "shapes": [
@@ -2963,7 +3103,8 @@
    "name": "Tree hugger",
    "description": "Loves the forest.",
    "group": "Nature and seasons",
-   "color": "#ff9b3d",
+   "color": "#ff7f11",
+   "colorName": "lido",
    "icon": "tree",
    "svg": "svg/treehugger.svg",
    "shapes": [
@@ -2982,7 +3123,8 @@
    "name": "Prepared",
    "description": "Always has an umbrella.",
    "group": "Nature and seasons",
-   "color": "#3b82f6",
+   "color": "#00b3ff",
+   "colorName": "highdive",
    "icon": "umbrella",
    "svg": "svg/umbrella.svg",
    "shapes": [
@@ -3001,7 +3143,8 @@
    "name": "Snow day",
    "description": "Snowed in with friends.",
    "group": "Nature and seasons",
-   "color": "#00d4ff",
+   "color": "#38bdf8",
+   "colorName": "ice",
    "icon": "cloudSnow",
    "svg": "svg/snowy.svg",
    "shapes": [
@@ -3032,7 +3175,8 @@
    "name": "Firefly",
    "description": "Glows in the dark.",
    "group": "Nature and seasons",
-   "color": "#ff9b3d",
+   "color": "#f4511e",
+   "colorName": "sunburn",
    "icon": "flame",
    "svg": "svg/firefly.svg",
    "shapes": [
@@ -3051,7 +3195,8 @@
    "name": "Sunrise",
    "description": "A fresh start.",
    "group": "Nature and seasons",
-   "color": "#ff9b3d",
+   "color": "#ffd23f",
+   "colorName": "yellow",
    "icon": "sunrise",
    "svg": "svg/sunrise.svg",
    "shapes": [
@@ -3074,7 +3219,8 @@
    "name": "Open source",
    "description": "Shares code with everyone.",
    "group": "Tech",
-   "color": "#3b82f6",
+   "color": "#2f80ed",
+   "colorName": "deeplane",
    "icon": "gitBranch",
    "svg": "svg/opensource.svg",
    "shapes": [
@@ -3105,7 +3251,8 @@
    "name": "Public domain",
    "description": "Gives work to the world with no strings.",
    "group": "Tech",
-   "color": "#00d4ff",
+   "color": "#38bdf8",
+   "colorName": "ice",
    "icon": "unlock",
    "svg": "svg/publicdomain.svg",
    "shapes": [
@@ -3128,7 +3275,8 @@
    "name": "CC0",
    "description": "Dedicates work to the public domain.",
    "group": "Tech",
-   "color": "#ff9b3d",
+   "color": "#ffd23f",
+   "colorName": "yellow",
    "icon": "globe",
    "svg": "svg/cc0.svg",
    "shapes": [
@@ -3151,7 +3299,8 @@
    "name": "Sysadmin",
    "description": "Keeps the servers running.",
    "group": "Tech",
-   "color": "#3b82f6",
+   "color": "#0ea5e9",
+   "colorName": "aqua",
    "icon": "server",
    "svg": "svg/sysadmin.svg",
    "shapes": [
@@ -3178,7 +3327,8 @@
    "name": "Data keeper",
    "description": "Knows where everything is stored.",
    "group": "Tech",
-   "color": "#00d4ff",
+   "color": "#3ad7ff",
+   "colorName": "splash",
    "icon": "database",
    "svg": "svg/database.svg",
    "shapes": [
@@ -3201,7 +3351,8 @@
    "name": "Hardware hacker",
    "description": "Solders things together.",
    "group": "Tech",
-   "color": "#ff9b3d",
+   "color": "#ffb03b",
+   "colorName": "mango",
    "icon": "cpu",
    "svg": "svg/chipper.svg",
    "shapes": [
@@ -3224,7 +3375,8 @@
    "name": "Plugin maker",
    "description": "Extends other people's apps.",
    "group": "Tech",
-   "color": "#3b82f6",
+   "color": "#1d4ed8",
+   "colorName": "deepdive",
    "icon": "plugin",
    "svg": "svg/pluginmaker.svg",
    "shapes": [
@@ -3248,6 +3400,7 @@
    "description": "Speaks fluent JSON.",
    "group": "Tech",
    "color": "#00d4ff",
+   "colorName": "cyan",
    "icon": "braces",
    "svg": "svg/apidev.svg",
    "shapes": [
@@ -3266,7 +3419,8 @@
    "name": "Terminal",
    "description": "Lives in the command line.",
    "group": "Tech",
-   "color": "#ff9b3d",
+   "color": "#ff5a00",
+   "colorName": "orangeade",
    "icon": "terminal",
    "svg": "svg/terminal.svg",
    "shapes": [
@@ -3285,7 +3439,8 @@
    "name": "Connected",
    "description": "Never offline.",
    "group": "Tech",
-   "color": "#00d4ff",
+   "color": "#22d3ee",
+   "colorName": "chlorine",
    "icon": "wifi",
    "svg": "svg/wifi.svg",
    "shapes": [
@@ -3313,6 +3468,7 @@
    "description": "Lives in the cloud.",
    "group": "Tech",
    "color": "#3b82f6",
+   "colorName": "blue",
    "icon": "cloud",
    "svg": "svg/cloud.svg",
    "shapes": [
@@ -3327,7 +3483,8 @@
    "name": "Code scanner",
    "description": "Scans every QR code.",
    "group": "Tech",
-   "color": "#ff9b3d",
+   "color": "#ffa552",
+   "colorName": "creamsicle",
    "icon": "qr",
    "svg": "svg/qr.svg",
    "shapes": [
@@ -3354,7 +3511,8 @@
    "name": "Keyboard warrior",
    "description": "Types fast and loud.",
    "group": "Tech",
-   "color": "#3b82f6",
+   "color": "#00b3ff",
+   "colorName": "highdive",
    "icon": "keyboard",
    "svg": "svg/keyboard.svg",
    "shapes": [
@@ -3377,7 +3535,8 @@
    "name": "Shortcut master",
    "description": "Never touches the mouse.",
    "group": "Tech",
-   "color": "#00d4ff",
+   "color": "#06b6d4",
+   "colorName": "lagoon",
    "icon": "command",
    "svg": "svg/shortcut.svg",
    "shapes": [
@@ -3396,7 +3555,8 @@
    "name": "Committer",
    "description": "Commits early and often.",
    "group": "Tech",
-   "color": "#ff9b3d",
+   "color": "#ffe45c",
+   "colorName": "lemon",
    "icon": "gitCommit",
    "svg": "svg/gitter.svg",
    "shapes": [
@@ -3415,7 +3575,8 @@
    "name": "Fixer",
    "description": "Fixes what is broken.",
    "group": "Tech",
-   "color": "#3b82f6",
+   "color": "#2f80ed",
+   "colorName": "deeplane",
    "icon": "wrench",
    "svg": "svg/wrench.svg",
    "shapes": [
@@ -3430,7 +3591,8 @@
    "name": "Bot maker",
    "description": "Builds helpful bots.",
    "group": "Tech",
-   "color": "#00d4ff",
+   "color": "#38bdf8",
+   "colorName": "ice",
    "icon": "wand",
    "svg": "svg/robot.svg",
    "shapes": [
@@ -3453,7 +3615,8 @@
    "name": "Fully charged",
    "description": "Never runs out of energy.",
    "group": "Tech",
-   "color": "#ff9b3d",
+   "color": "#ff9f5a",
+   "colorName": "apricot",
    "icon": "battery",
    "svg": "svg/battery.svg",
    "shapes": [
@@ -3476,7 +3639,8 @@
    "name": "First message",
    "description": "Sent a first message.",
    "group": "Phosphor firsts",
-   "color": "#00d4ff",
+   "color": "#3ad7ff",
+   "colorName": "splash",
    "icon": "send",
    "svg": "svg/firstmessage.svg",
    "shapes": [
@@ -3495,7 +3659,8 @@
    "name": "Hundred messages",
    "description": "Sent a hundred messages.",
    "group": "Phosphor firsts",
-   "color": "#3b82f6",
+   "color": "#0ea5e9",
+   "colorName": "aqua",
    "icon": "chat",
    "svg": "svg/hundred.svg",
    "shapes": [
@@ -3511,6 +3676,7 @@
    "description": "Sent a thousand messages.",
    "group": "Phosphor firsts",
    "color": "#ff9b3d",
+   "colorName": "orange",
    "icon": "chats",
    "svg": "svg/thousand.svg",
    "shapes": [
@@ -3529,7 +3695,8 @@
    "name": "Emoji maker",
    "description": "Made an emoji for a server.",
    "group": "Phosphor firsts",
-   "color": "#ff9b3d",
+   "color": "#ff7f11",
+   "colorName": "lido",
    "icon": "smile",
    "svg": "svg/emojimaker.svg",
    "shapes": [
@@ -3557,6 +3724,7 @@
    "description": "Made a sticker.",
    "group": "Phosphor firsts",
    "color": "#00d4ff",
+   "colorName": "cyan",
    "icon": "tag",
    "svg": "svg/stickermaker.svg",
    "shapes": [
@@ -3575,7 +3743,8 @@
    "name": "Voice debut",
    "description": "Joined a first voice call.",
    "group": "Phosphor firsts",
-   "color": "#3b82f6",
+   "color": "#1d4ed8",
+   "colorName": "deepdive",
    "icon": "mic",
    "svg": "svg/voicefirst.svg",
    "shapes": [
@@ -3598,7 +3767,8 @@
    "name": "On camera",
    "description": "Turned the camera on.",
    "group": "Phosphor firsts",
-   "color": "#00d4ff",
+   "color": "#22d3ee",
+   "colorName": "chlorine",
    "icon": "camera",
    "svg": "svg/camfirst.svg",
    "shapes": [
@@ -3617,7 +3787,8 @@
    "name": "Soundboard hero",
    "description": "Played the perfect sound.",
    "group": "Phosphor firsts",
-   "color": "#ff9b3d",
+   "color": "#f4511e",
+   "colorName": "sunburn",
    "icon": "speaker",
    "svg": "svg/soundboard.svg",
    "shapes": [
@@ -3641,6 +3812,7 @@
    "description": "Drew on a whiteboard channel.",
    "group": "Phosphor firsts",
    "color": "#3b82f6",
+   "colorName": "blue",
    "icon": "highlighter",
    "svg": "svg/whiteboarder.svg",
    "shapes": [
@@ -3663,7 +3835,8 @@
    "name": "Forum poster",
    "description": "Started a forum post.",
    "group": "Phosphor firsts",
-   "color": "#00d4ff",
+   "color": "#06b6d4",
+   "colorName": "lagoon",
    "icon": "newspaper",
    "svg": "svg/forumposter.svg",
    "shapes": [
@@ -3686,7 +3859,8 @@
    "name": "Gallerist",
    "description": "Shared a picture in a gallery.",
    "group": "Phosphor firsts",
-   "color": "#ff9b3d",
+   "color": "#fb8c00",
+   "colorName": "marmalade",
    "icon": "fileImage",
    "svg": "svg/gallerist.svg",
    "shapes": [
@@ -3713,7 +3887,8 @@
    "name": "Pollster",
    "description": "Made a poll.",
    "group": "Phosphor firsts",
-   "color": "#3b82f6",
+   "color": "#00b3ff",
+   "colorName": "highdive",
    "icon": "pieChart",
    "svg": "svg/pollmaker.svg",
    "shapes": [
@@ -3732,7 +3907,8 @@
    "name": "Thread weaver",
    "description": "Started a thread.",
    "group": "Phosphor firsts",
-   "color": "#00d4ff",
+   "color": "#38bdf8",
+   "colorName": "ice",
    "icon": "merge",
    "svg": "svg/threader.svg",
    "shapes": [
@@ -3763,7 +3939,8 @@
    "name": "Bookmarker",
    "description": "Saved something for later.",
    "group": "Phosphor firsts",
-   "color": "#ff9b3d",
+   "color": "#ffd23f",
+   "colorName": "yellow",
    "icon": "bookmark",
    "svg": "svg/bookmarker.svg",
    "shapes": [
@@ -3778,7 +3955,8 @@
    "name": "Pinner",
    "description": "Pinned a message.",
    "group": "Phosphor firsts",
-   "color": "#3b82f6",
+   "color": "#2f80ed",
+   "colorName": "deeplane",
    "icon": "pin",
    "svg": "svg/pinner.svg",
    "shapes": [
@@ -3797,7 +3975,8 @@
    "name": "Customizer",
    "description": "Made their own theme.",
    "group": "Phosphor firsts",
-   "color": "#00d4ff",
+   "color": "#3ad7ff",
+   "colorName": "splash",
    "icon": "swatches",
    "svg": "svg/customizer.svg",
    "shapes": [
@@ -3824,7 +4003,8 @@
    "name": "Role stylist",
    "description": "Gave a role its own style.",
    "group": "Phosphor firsts",
-   "color": "#ff9b3d",
+   "color": "#ffb03b",
+   "colorName": "mango",
    "icon": "palette",
    "svg": "svg/rolestyler.svg",
    "shapes": [
@@ -3851,7 +4031,8 @@
    "name": "Keydown user",
    "description": "Wrote with Keydown styles.",
    "group": "Phosphor firsts",
-   "color": "#3b82f6",
+   "color": "#0ea5e9",
+   "colorName": "aqua",
    "icon": "code",
    "svg": "svg/keydowner.svg",
    "shapes": [
@@ -3867,6 +4048,7 @@
    "description": "Made a first friend.",
    "group": "Phosphor firsts",
    "color": "#00d4ff",
+   "colorName": "cyan",
    "icon": "userPlus",
    "svg": "svg/friender.svg",
    "shapes": [
@@ -3889,7 +4071,8 @@
    "name": "Inviter",
    "description": "Brought a friend along.",
    "group": "Phosphor firsts",
-   "color": "#ff9b3d",
+   "color": "#ff5a00",
+   "colorName": "orangeade",
    "icon": "send",
    "svg": "svg/inviter.svg",
    "shapes": [
@@ -3908,7 +4091,8 @@
    "name": "Birthday",
    "description": "It is their birthday!",
    "group": "Events",
-   "color": "#ff9b3d",
+   "color": "#ffd23f",
+   "colorName": "yellow",
    "icon": "gift",
    "svg": "svg/birthday.svg",
    "shapes": [
@@ -3939,7 +4123,8 @@
    "name": "New year",
    "description": "Celebrated the new year here.",
    "group": "Events",
-   "color": "#00d4ff",
+   "color": "#ffe45c",
+   "colorName": "lemon",
    "icon": "sparkles",
    "svg": "svg/newyear.svg",
    "shapes": [
@@ -3962,7 +4147,8 @@
    "name": "Launch day",
    "description": "Was here for a big launch.",
    "group": "Events",
-   "color": "#3b82f6",
+   "color": "#1d4ed8",
+   "colorName": "deepdive",
    "icon": "rocket",
    "svg": "svg/launch.svg",
    "shapes": [
@@ -3990,6 +4176,7 @@
    "description": "Took part in a hackathon.",
    "group": "Events",
    "color": "#3b82f6",
+   "colorName": "blue",
    "icon": "terminal",
    "svg": "svg/hackathon.svg",
    "shapes": [
@@ -4008,7 +4195,8 @@
    "name": "Game jam",
    "description": "Made a game in a weekend.",
    "group": "Events",
-   "color": "#ff9b3d",
+   "color": "#f4511e",
+   "colorName": "sunburn",
    "icon": "gamepad",
    "svg": "svg/gamejam.svg",
    "shapes": [
@@ -4035,7 +4223,8 @@
    "name": "Quiz night",
    "description": "Joined a quiz night.",
    "group": "Events",
-   "color": "#00d4ff",
+   "color": "#22d3ee",
+   "colorName": "chlorine",
    "icon": "help",
    "svg": "svg/quiznight.svg",
    "shapes": [
@@ -4058,7 +4247,8 @@
    "name": "Movie night",
    "description": "Watched together.",
    "group": "Events",
-   "color": "#3b82f6",
+   "color": "#00b3ff",
+   "colorName": "highdive",
    "icon": "film",
    "svg": "svg/movienight.svg",
    "shapes": [
@@ -4077,7 +4267,8 @@
    "name": "Art contest",
    "description": "Entered an art contest.",
    "group": "Events",
-   "color": "#00d4ff",
+   "color": "#06b6d4",
+   "colorName": "lagoon",
    "icon": "palette",
    "svg": "svg/artcontest.svg",
    "shapes": [
@@ -4104,7 +4295,8 @@
    "name": "Charity",
    "description": "Helped a good cause.",
    "group": "Events",
-   "color": "#ff9b3d",
+   "color": "#f4511e",
+   "colorName": "sunburn",
    "icon": "heart",
    "svg": "svg/charity.svg",
    "shapes": [
@@ -4119,7 +4311,8 @@
    "name": "Community day",
    "description": "Joined a community day.",
    "group": "Events",
-   "color": "#00d4ff",
+   "color": "#38bdf8",
+   "colorName": "ice",
    "icon": "users",
    "svg": "svg/community.svg",
    "shapes": [
